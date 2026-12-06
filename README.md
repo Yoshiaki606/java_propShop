@@ -129,12 +129,3 @@ docker compose ps
 ```
 
 Khi toàn bộ các container ở trạng thái `Up`, bạn có thể mở trình duyệt để truy cập.
-
----
-
-## 🔗 Liên Kết Truy Cập Nhanh
-
-* **Trang chủ Website**: **[http://localhost:8000](http://localhost:8000)** (Hoặc truy cập trực tiếp qua cổng **[http://localhost:8080](http://localhost:8080)**).
-* **Trang quản lý dịch vụ (Eureka)**: **[http://localhost:8761](http://localhost:8761)**.
-* **Bộ sưu tập Postman để thử nghiệm API**: Bạn có thể tìm thấy tệp JSON Postman được cấu hình sẵn tại thư mục:
-  `C:\Users\LAPTOP\.gemini\antigravity-ide\brain\9eac36b1-f672-4018-824e-bc17872c8a47\realestate_postman_collection.json`
